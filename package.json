@@ -8,7 +8,10 @@
     "start": "next start",
     "lint": "eslint",
     "check:budget": "node scripts/check-request-budget.mjs",
-    "check:budget:live": "node scripts/check-request-budget.mjs --live"
+    "check:budget:live": "node scripts/check-request-budget.mjs --live",
+    "search:sql": "node --no-warnings scripts/build-search-db.mjs",
+    "search:import": "wrangler d1 execute ramayanapath-search --remote --file search-db/search.sql",
+    "search:import:local": "wrangler d1 execute ramayanapath-search --local --file search-db/search.sql"
   },
   "dependencies": {
     "next": "16.2.1",
@@ -23,6 +26,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.1",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.166.0"
   }
 }

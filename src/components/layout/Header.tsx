@@ -36,6 +36,9 @@ export default function Header() {
               Home
             </Link>
             <KandsDropdown />
+            <Link href="/search" className="text-sm text-[var(--muted)] hover:text-[var(--foreground)] transition-colors" prefetch={false}>
+              Search
+            </Link>
             <Link href="/navahn-parayan" className="text-sm text-[var(--muted)] hover:text-[var(--foreground)] transition-colors" prefetch={false}>
               Nine-day Paath
             </Link>
@@ -144,6 +147,9 @@ function MobileMenu() {
             )
           )}
           <div className="my-1 border-t border-[var(--card-border)]" />
+          <Link href="/search" className="block px-3 py-2 rounded-md text-sm hover:bg-[var(--verse-bg)] transition-colors" prefetch={false}>
+            Search
+          </Link>
           <Link href="/navahn-parayan" className="block px-3 py-2 rounded-md text-sm hover:bg-[var(--verse-bg)] transition-colors" prefetch={false}>
             Nine-day Paath
           </Link>

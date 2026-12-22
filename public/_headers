@@ -15,6 +15,47 @@
 /meanings/*
   Cache-Control: public, max-age=86400
 
+# The pages themselves. Pages serves them max-age=0, must-revalidate by
+# default, so a browser moving between verses re-downloads ~300 KB of HTML it
+# already holds. The verses never change; five minutes covers a sitting and is
+# short enough that a page cached just before a deploy, which names that
+# build's fingerprinted chunks, is gone before anyone notices. Listed by path
+# rather than /* so the favicon and manifest lifetimes below are not touched.
+/
+  Cache-Control: public, max-age=300, must-revalidate
+/about
+  Cache-Control: public, max-age=300, must-revalidate
+/navahn-parayan
+  Cache-Control: public, max-age=300, must-revalidate
+/search
+  Cache-Control: public, max-age=300, must-revalidate
+/bookmarks
+  Cache-Control: public, max-age=300, must-revalidate
+/hi
+  Cache-Control: public, max-age=300, must-revalidate
+/hi/*
+  Cache-Control: public, max-age=300, must-revalidate
+/bal-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/ayodhya-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/aranya-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/kishkindha-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/sundar-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/lanka-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/uttar-kand
+  Cache-Control: public, max-age=300, must-revalidate
+/:kand/doha/*
+  Cache-Control: public, max-age=300, must-revalidate
+/:kand/sarga/*
+  Cache-Control: public, max-age=300, must-revalidate
+/:kand/paath
+  Cache-Control: public, max-age=300, must-revalidate
+
 # Stable names, so a month costs nothing and a changed icon still lands.
 /favicon.ico
   Cache-Control: public, max-age=2592000
